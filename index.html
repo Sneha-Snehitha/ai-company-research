@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Relu Consultancy - Company Research</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo-box">
+        <div class="logo-icon">▰</div>
+        <div>
+          <h2>Relu Consultancy</h2>
+          <p>COMPANY INTELLIGENCE</p>
+        </div>
+      </div>
+
+      <button class="new-research-btn">+ New Research</button>
+
+      <div class="tab-buttons">
+        <button class="tab active">API</button>
+        <button class="tab">DISCORD</button>
+      </div>
+
+      <div class="sidebar-section">
+        <label>OPENROUTER API KEY</label>
+        <input type="text" placeholder="sk-or-v1-..." />
+      </div>
+
+      <div class="sidebar-section">
+        <label>SERPER.DEV API KEY</label>
+        <input type="text" placeholder="Your Serper key..." />
+      </div>
+
+      <div class="sidebar-section">
+        <label>AI MODEL</label>
+        <select>
+          <option>Claude Sonnet 4.5</option>
+          <option>GPT-4o</option>
+          <option>Gemini 1.5 Pro</option>
+        </select>
+      </div>
+
+      <button class="save-btn">Save Configuration</button>
+
+      <div class="how-it-works">
+        <h4>HOW IT WORKS</h4>
+        <p>OPENROUTER • SERPER • PDF REPORT</p>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div class="top-bar">
+        <h1>Company Research</h1>
+        <span class="live-badge">● LIVE</span>
+      </div>
+
+      <section class="hero">
+        <p class="mini-title">AI-POWERED INTELLIGENCE</p>
+        <h2>Know any company<br />in minutes.</h2>
+        <p class="hero-subtext">
+          Enter a company name or website URL to get AI-powered insights,
+          competitor analysis, pain points, and a professional PDF report.
+        </p>
+
+        <div class="company-tags">
+          <span>notion.so</span>
+          <span>Figma</span>
+          <span>Linear</span>
+          <span>Vercel</span>
+        </div>
+
+        <div class="config-note">
+          <span></span>
+          <p>Configure API keys in the sidebar to get started</p>
+          <span></span>
+        </div>
+      </section>
+
+      <!-- Search Bar -->
+      <section class="search-section">
+        <div class="search-box">
+          <input
+            type="text"
+            id="companyInput"
+            placeholder="Enter a company name (e.g. Aurora Labs) or website URL (e.g. https://aurora.dev)..."
+          />
+          <button id="researchBtn">Research →</button>
+        </div>
+        <p class="search-hint">ENTER TO RESEARCH • SHIFT+ENTER FOR NEW LINE</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
